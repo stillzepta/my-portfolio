@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Krishna Verma’s student portfolio, featuring education, skills and projects.">
+  <title>Krishna Verma — Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell topbar">
+      <a class="brand" href="#home"><span>KV</span> Krishna Verma</a>
+      <button id="menu" type="button" class="icon menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+      </nav>
+      <button type="button" id="theme" class="icon" aria-label="Switch to light mode">☼</button>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> BossCoder School of Technology</p>
+        <h1 id="name">Krishna<br><em>Verma.</em></h1>
+        <p class="lead">First-year technology student and founder of Zyro House.</p>
+        <p class="muted">Welcome to my portfolio. I’m learning to build for the web and exploring how technology can help creators.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button" href="#about">About me</a></div>
+      </div>
+      <div class="avatar" role="img" aria-label="Krishna Verma’s initials avatar">
+        <div class="orbit"></div><span aria-hidden="true">KV</span><b aria-hidden="true">✦</b>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <p class="eyebrow">About</p><h2 id="about-title">A bit about me</h2>
+      <div class="split">
+        <p class="intro">I’m Krishna, a first-year student at BossCoder School of Technology. I’m currently exploring web development and practising programming through small projects.</p>
+        <div class="card"><h3>What I’m working toward</h3><p>I want to become more confident at building useful web experiences. Outside class, I run Zyro House, a creator management agency.</p></div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <p class="eyebrow">Education</p><h2 id="education-title">Academic background</h2>
+      <div class="split">
+        <article class="card"><p class="eyebrow">First year</p><h3>BossCoder School of Technology</h3><p>Current studies. Course and department details to be added.</p></article>
+        <article class="card"><p class="eyebrow">School</p><h3>Prior schooling</h3><p>School name, qualification and graduation year to be added.</p></article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <p class="eyebrow">Skills</p><h2 id="skills-title">What I’m practising</h2>
+      <p class="muted">These example levels can be updated with my own self-assessment.</p>
+      <div class="split">
+        <div class="card"><h3>Technical</h3>
+          <label for="html">HTML <span>75%</span></label><progress id="html" value="75" max="100">75%</progress>
+          <label for="css">CSS <span>65%</span></label><progress id="css" value="65" max="100">65%</progress>
+          <label for="js">JavaScript <span>55%</span></label><progress id="js" value="55" max="100">55%</progress>
+          <label for="java">Java <span>60%</span></label><progress id="java" value="60" max="100">60%</progress>
+        </div>
+        <div class="card"><h3>People skills</h3>
+          <label for="communication">Communication <span>75%</span></label><progress id="communication" value="75" max="100">75%</progress>
+          <label for="teamwork">Teamwork <span>70%</span></label><progress id="teamwork" value="70" max="100">70%</progress>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <p class="eyebrow">Projects</p><h2 id="projects-title">What I’ve built</h2>
+      <article class="card project">
+        <div class="project-art" role="img" aria-label="Illustration of a portfolio webpage with a profile avatar and content cards">
+          <div class="mock" aria-hidden="true"><div class="mock-top">● ● ●</div><div class="mock-content"><div><strong>Krishna<br>Verma.</strong><i></i><i></i></div><b>KV</b></div><div class="mock-cards"><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="project-copy"><p class="eyebrow">Student project</p><h3>Personal Portfolio Website</h3><p>A responsive profile with section navigation, two color themes, and a contact form that demonstrates input validation.</p>
+          <ul class="tags" aria-label="Technologies used"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <button class="button" type="button" id="open-project">View project details <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+      <dialog id="project-dialog" aria-labelledby="project-title">
+        <form method="dialog"><button class="icon close" aria-label="Close project details">×</button></form>
+        <p class="eyebrow">Student project</p><h3 id="project-title">Personal Portfolio Website</h3>
+        <p>The site uses semantic HTML for structure, CSS Grid and media queries for layout, and vanilla JavaScript for navigation, theme switching, and form validation.</p>
+        <p>Your theme choice is remembered in the current browser. The contact form validates your input locally.</p>
+      </dialog>
+    </section>
+
+    <section id="interests" aria-labelledby="interests-title">
+      <p class="eyebrow">Interests</p><h2 id="interests-title">What I enjoy exploring</h2>
+      <div class="tiles">
+        <article class="card"><span class="symbol" aria-hidden="true">⌘</span><h3>Coding challenges</h3><p>Practising algorithms and problem solving in Java.</p></article>
+        <article class="card"><span class="symbol" aria-hidden="true">✎</span><h3>Creative writing</h3><p>Exploring ideas through poetry and short pieces.</p></article>
+        <article class="card"><span class="symbol" aria-hidden="true">▷</span><h3>Creator strategy</h3><p>Learning how online creators develop their content and grow their audiences.</p></article>
+      </div>
+    </section>
+
+    <section id="achievements" aria-labelledby="achievements-title">
+      <p class="eyebrow">Achievements</p><h2 id="achievements-title">Milestones</h2>
+      <div class="split">
+        <article class="card"><p class="eyebrow">2025</p><h3>Started Zyro House</h3><p>Built a creator management agency focused on supporting online creators.</p></article>
+        <article class="card"><p class="eyebrow">Certificates and events</p><h3>Academic and technical achievements</h3><p>Verified certificates, awards and event participation can be added here.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">Contact</p><h2 id="contact-title">Get in touch</h2>
+      <div class="split">
+        <div><p class="muted">Try the contact form below. It validates your input in this browser.</p>
+          <!-- Replace the pending text with verified contact links before sharing. -->
+          <dl class="contact-list"><div><dt>Email</dt><dd>To be added</dd></div><div><dt>LinkedIn</dt><dd>To be added</dd></div><div><dt>GitHub</dt><dd>To be added</dd></div></dl>
+        </div>
+        <form id="contact-form" class="card" novalidate>
+          <label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required maxlength="100" aria-describedby="name-error"><small id="name-error" class="error"></small>
+          <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error"><small id="email-error" class="error"></small>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" required maxlength="2000" aria-describedby="message-error"></textarea><small id="message-error" class="error"></small>
+          <button class="button primary" type="submit">Validate message</button><p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Krishna Verma</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
